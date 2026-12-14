@@ -6,6 +6,7 @@
 - Zadání a řešení praktických úkolů a projektů
 - Dodatečné materiály k výuce (odkazy, články, videa, infografiky)
 - [Zásady používání AI nástrojů](./AI.md)
+- [Práce s repozitářem portfolia](./práce%20s%20repozitářem/README.md)
 
 ---
 

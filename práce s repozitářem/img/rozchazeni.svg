@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="860" height="280" fill="#fff"/>
+  <text x="20" y="70" font-size="15" font-weight="700" fill="#166534">GitHub</text>
+  <text x="20" y="200" font-size="15" font-weight="700" fill="#1e40af">Počítač</text>
+  <g stroke="#94a3b8" stroke-width="3">
+    <line x1="160" y1="65" x2="460" y2="65"/>
+    <line x1="160" y1="195" x2="460" y2="195"/>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#fff">
+    <circle cx="180" cy="65" r="20" fill="#64748b"/><text x="180" y="70">A</text>
+    <circle cx="300" cy="65" r="20" fill="#64748b"/><text x="300" y="70">B</text>
+    <circle cx="440" cy="65" r="20" fill="#16a34a"/><text x="440" y="70">C</text>
+    <circle cx="180" cy="195" r="20" fill="#64748b"/><text x="180" y="200">A</text>
+    <circle cx="300" cy="195" r="20" fill="#64748b"/><text x="300" y="200">B</text>
+    <circle cx="440" cy="195" r="20" fill="#2563eb"/><text x="440" y="200">D</text>
+  </g>
+  <text x="440" y="18" font-size="13" fill="#166534" text-anchor="middle">úprava přes web</text>
+  <text x="440" y="34" font-size="13" fill="#166534" text-anchor="middle">(nebo z jiného PC)</text>
+  <text x="440" y="240" font-size="13" fill="#1e40af" text-anchor="middle">váš nový commit –</text>
+  <text x="440" y="256" font-size="13" fill="#1e40af" text-anchor="middle">bez předchozího pull</text>
+  <text x="240" y="130" font-size="13" fill="#64748b" text-anchor="middle">A, B = společná historie</text>
+  <defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+  <path d="M465,185 C560,160 560,95 465,75" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#r)"/>
+  <text x="570" y="125" font-size="30" fill="#dc2626" font-weight="800">✗</text>
+  <rect x="600" y="70" width="245" height="130" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="615" y="98" font-size="15" font-weight="700" fill="#991b1b">git push → odmítnuto</text>
+  <text x="615" y="122" font-size="13" fill="#7f1d1d">GitHub má commit C,</text>
+  <text x="615" y="140" font-size="13" fill="#7f1d1d">který vy nemáte. Push by ho</text>
+  <text x="615" y="158" font-size="13" fill="#7f1d1d">smazal, proto ho Git odmítne.</text>
+  <text x="615" y="184" font-size="13" font-weight="700" fill="#7f1d1d">Řešení: nejdřív pull.</text>
+</svg>

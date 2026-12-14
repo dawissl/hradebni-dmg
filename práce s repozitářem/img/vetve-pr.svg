@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="860" height="250" fill="#fff"/>
+  <text x="20" y="85" font-size="15" font-weight="700" fill="#166534">main</text>
+  <text x="20" y="185" font-size="15" font-weight="700" fill="#1e40af">blok-08</text>
+  <g stroke="#94a3b8" stroke-width="3" fill="none">
+    <line x1="110" y1="80" x2="800" y2="80"/>
+    <path d="M230,80 C270,80 270,180 310,180 L560,180 C610,180 610,80 650,80" stroke="#60a5fa"/>
+  </g>
+  <g font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
+    <circle cx="120" cy="80" r="17" fill="#64748b"/>
+    <circle cx="230" cy="80" r="17" fill="#64748b"/>
+    <circle cx="340" cy="180" r="17" fill="#2563eb"/>
+    <circle cx="430" cy="180" r="17" fill="#2563eb"/>
+    <circle cx="520" cy="180" r="17" fill="#2563eb"/>
+    <circle cx="650" cy="80" r="19" fill="#a855f7"/><text x="650" y="85">M</text>
+    <circle cx="770" cy="80" r="17" fill="#64748b"/>
+  </g>
+  <text x="430" y="218" font-size="13" fill="#1e40af" text-anchor="middle">rozpracovaný blok – na webu zatím není vidět</text>
+  <text x="230" y="50" font-size="12" fill="#334155" text-anchor="middle">git switch -c blok-08</text>
+  <rect x="570" y="12" width="160" height="40" rx="8" fill="#f5f3ff" stroke="#a855f7"/>
+  <text x="650" y="30" font-size="13" font-weight="700" fill="#6b21a8" text-anchor="middle">Pull request</text>
+  <text x="650" y="46" font-size="12" fill="#6b21a8" text-anchor="middle">kontrola → Merge</text>
+  <text x="676" y="112" font-size="12" fill="#166534">← tady se aktualizuje web</text>
+</svg>

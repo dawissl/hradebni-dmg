@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+  <rect width="860" height="260" fill="#fff"/>
+  <g font-size="12" text-anchor="middle">
+    <rect x="20" y="40" width="150" height="110" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="95" y="72" font-size="22" font-weight="800" fill="#166534">1. Pull</text>
+    <text x="95" y="96" fill="#14532d">stáhněte změny</text>
+    <text x="95" y="114" fill="#14532d">z GitHubu</text>
+    <text x="95" y="138" font-family="Consolas, monospace" fill="#14532d">git pull</text>
+    <rect x="190" y="40" width="150" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="265" y="72" font-size="20" font-weight="700" fill="#1e3a8a">2. Úpravy</text>
+    <text x="265" y="96" fill="#334155">pište, přidávejte</text>
+    <text x="265" y="114" fill="#334155">obrázky, uložte</text>
+    <text x="265" y="138" font-family="Consolas, monospace" fill="#334155">Ctrl + S</text>
+    <rect x="360" y="40" width="150" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="435" y="72" font-size="20" font-weight="700" fill="#1e3a8a">3. Stage</text>
+    <text x="435" y="96" fill="#334155">vyberte, co</text>
+    <text x="435" y="114" fill="#334155">uložit do verze</text>
+    <text x="435" y="138" font-family="Consolas, monospace" fill="#334155">git add .</text>
+    <rect x="530" y="40" width="150" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="605" y="72" font-size="20" font-weight="700" fill="#1e3a8a">4. Commit</text>
+    <text x="605" y="96" fill="#334155">uložte verzi</text>
+    <text x="605" y="114" fill="#334155">se zprávou</text>
+    <text x="605" y="138" font-family="Consolas, monospace" fill="#334155">git commit -m "…"</text>
+    <rect x="700" y="40" width="140" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="770" y="72" font-size="20" font-weight="700" fill="#1e3a8a">5. Push</text>
+    <text x="770" y="96" fill="#334155">odešlete verze</text>
+    <text x="770" y="114" fill="#334155">na GitHub</text>
+    <text x="770" y="138" font-family="Consolas, monospace" fill="#334155">git push</text>
+  </g>
+  <g stroke="#334155" stroke-width="2">
+    <line x1="171" y1="95" x2="188" y2="95" marker-end="url(#a)"/>
+    <line x1="341" y1="95" x2="358" y2="95" marker-end="url(#a)"/>
+    <line x1="511" y1="95" x2="528" y2="95" marker-end="url(#a)"/>
+    <line x1="681" y1="95" x2="698" y2="95" marker-end="url(#a)"/>
+  </g>
+  <path d="M770,152 L770,190 L95,190 L95,154" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="432" y="182" font-size="13" fill="#475569" text-anchor="middle">příště zase začněte stažením změn</text>
+  <rect x="20" y="210" width="820" height="38" rx="8" fill="#fff7ed" stroke="#ea580c"/>
+  <text x="430" y="235" font-size="15" fill="#9a3412" text-anchor="middle"><tspan font-weight="700">Zlaté pravidlo:</tspan> každou práci začněte krokem 1 (pull) a skončete krokem 5 (push).</text>
+</svg>

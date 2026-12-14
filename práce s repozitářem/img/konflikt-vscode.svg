@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="880" height="330" fill="#fff"/>
+  <rect x="10" y="10" width="600" height="300" rx="8" fill="#1e1e1e"/>
+  <rect x="10" y="10" width="600" height="28" rx="8" fill="#252526"/>
+  <rect x="10" y="10" width="140" height="28" fill="#1e1e1e"/>
+  <text x="24" y="29" font-size="12" fill="#ffffff">about.md  <tspan fill="#f48771">!</tspan></text>
+  <g font-family="Consolas, monospace" font-size="13">
+    <text x="22" y="64" fill="#858585">1</text><text x="50" y="64" fill="#569cd6"># O mně</text>
+    <text x="22" y="86" fill="#858585">2</text>
+    <text x="50" y="108" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#9d9d9d">Accept Current Change | Accept Incoming Change | Accept Both Changes | Compare Changes</text>
+    <rect x="40" y="116" width="570" height="44" fill="#2a4a3a"/>
+    <rect x="40" y="116" width="570" height="22" fill="#2f6a4a"/>
+    <text x="22" y="132" fill="#858585">3</text><text x="50" y="132" fill="#d4d4d4">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD <tspan fill="#9d9d9d" font-family="Segoe UI, sans-serif" font-size="11">(Current Change)</tspan></text>
+    <text x="22" y="154" fill="#858585">4</text><text x="50" y="154" fill="#d4d4d4">Jmenuji se Petr Novák z 1.A.</text>
+    <text x="22" y="176" fill="#858585">5</text><text x="50" y="176" fill="#d4d4d4">=======</text>
+    <rect x="40" y="182" width="570" height="44" fill="#26405a"/>
+    <rect x="40" y="204" width="570" height="22" fill="#2b5a85"/>
+    <text x="22" y="198" fill="#858585">6</text><text x="50" y="198" fill="#d4d4d4">Jmenuji se Petr N.</text>
+    <text x="22" y="220" fill="#858585">7</text><text x="50" y="220" fill="#d4d4d4">&gt;&gt;&gt;&gt;&gt;&gt;&gt; a233c76 (Zkrácené jméno) <tspan fill="#9d9d9d" font-family="Segoe UI, sans-serif" font-size="11">(Incoming Change)</tspan></text>
+    <text x="22" y="242" fill="#858585">8</text>
+    <text x="22" y="264" fill="#858585">9</text><text x="50" y="264" fill="#569cd6">## Zájmy</text>
+  </g>
+  <rect x="460" y="276" width="140" height="26" rx="3" fill="#0e639c"/>
+  <text x="530" y="294" font-size="12" fill="#fff" text-anchor="middle">Resolve in Merge Editor</text>
+  <g font-size="13" fill="#0f172a">
+    <rect x="630" y="20" width="18" height="18" fill="#2f6a4a"/>
+    <text x="656" y="34" font-weight="700">Current Change</text>
+    <text x="630" y="54">verze, na kterou se změny</text>
+    <text x="630" y="70">aplikují (HEAD)</text>
+    <rect x="630" y="90" width="18" height="18" fill="#2b5a85"/>
+    <text x="656" y="104" font-weight="700">Incoming Change</text>
+    <text x="630" y="124">verze, která „přichází“</text>
+    <rect x="630" y="145" width="240" height="122" rx="8" fill="#fff7ed" stroke="#ea580c"/>
+    <text x="642" y="166" font-weight="700" fill="#9a3412">Pozor, záleží na způsobu:</text>
+    <text x="642" y="188" fill="#7c2d12">merge: Current = vaše,</text>
+    <text x="642" y="205" fill="#7c2d12">           Incoming = z GitHubu</text>
+    <text x="642" y="229" fill="#7c2d12">rebase: <tspan font-weight="700">obráceně</tspan> – Current =</text>
+    <text x="642" y="246" fill="#7c2d12">           z GitHubu, Incoming = vaše</text>
+    <text x="630" y="292">Kliknutím na volbu nad konfliktem</text>
+    <text x="630" y="308">VS Code značky sám odstraní.</text>
+  </g>
+</svg>

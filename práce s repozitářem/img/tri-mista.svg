@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+  </defs>
+  <rect width="860" height="300" fill="#ffffff"/>
+  <!-- počítač -->
+  <rect x="15" y="40" width="590" height="170" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="30" y="30" font-size="16" font-weight="700" fill="#1e40af">Váš počítač</text>
+  <rect x="35" y="80" width="160" height="90" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="115" y="115" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Pracovní složka</text>
+  <text x="115" y="137" font-size="12" fill="#475569" text-anchor="middle">soubory, které</text>
+  <text x="115" y="153" font-size="12" fill="#475569" text-anchor="middle">právě upravujete</text>
+  <rect x="240" y="80" width="140" height="90" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="310" y="115" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Připraveno</text>
+  <text x="310" y="137" font-size="12" fill="#475569" text-anchor="middle">(staging) – co půjde</text>
+  <text x="310" y="153" font-size="12" fill="#475569" text-anchor="middle">do příštího commitu</text>
+  <rect x="425" y="80" width="160" height="90" rx="10" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="505" y="115" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Lokální repozitář</text>
+  <text x="505" y="137" font-size="12" fill="#475569" text-anchor="middle">uložené verze</text>
+  <text x="505" y="153" font-size="12" fill="#475569" text-anchor="middle">(commity) v PC</text>
+  <!-- github -->
+  <rect x="660" y="40" width="185" height="170" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="675" y="30" font-size="16" font-weight="700" fill="#166534">GitHub</text>
+  <rect x="680" y="80" width="145" height="90" rx="10" fill="#fff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="752" y="115" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Vzdálený</text>
+  <text x="752" y="133" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">repozitář</text>
+  <text x="752" y="155" font-size="12" fill="#475569" text-anchor="middle">(origin) → web</text>
+  <!-- šipky -->
+  <line x1="197" y1="110" x2="236" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="217" y="100" font-size="12" font-family="Consolas, monospace" fill="#0f172a" text-anchor="middle">add</text>
+  <line x1="382" y1="110" x2="421" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="402" y="100" font-size="11" font-family="Consolas, monospace" fill="#0f172a" text-anchor="middle">commit</text>
+  <line x1="587" y1="110" x2="676" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="632" y="100" font-size="13" font-family="Consolas, monospace" font-weight="700" fill="#0f172a" text-anchor="middle">push</text>
+  <path d="M752,172 L752,250 L115,250 L115,174" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#g)"/>
+  <text x="433" y="275" font-size="14" font-family="Consolas, monospace" font-weight="700" fill="#166534" text-anchor="middle">pull  (stáhne změny z GitHubu do počítače)</text>
+</svg>
